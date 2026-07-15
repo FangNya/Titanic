@@ -1,2 +1,6 @@
-/artifacts/models
-__pycache__/train_baseline.cpython-311.pyc
+/artifacts/models/
+/artifacts/oof_predictions.csv
+/artifacts/test_predictions.csv
+/catboost_info/
+/submission.csv
+__pycache__/
